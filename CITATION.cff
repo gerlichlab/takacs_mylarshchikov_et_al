@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "This repository contains the analysis code for the article below. If you use it, please cite the article."
+title: "Analysis code for Takacs, Mylarshchikov et al., EMBO J 2026"
+type: software
+authors:
+  - name: Gerlich lab
+repository-code: "https://github.com/gerlichlab/takacs_mylarshchikov_et_al"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Nested TAD hierarchy defines cohesion zones on replicated chromosomes"
+  authors:
+    - family-names: Takacs
+      given-names: Zsuzsanna
+      orcid: "https://orcid.org/0000-0003-4741-6487"
+    - family-names: Mylarshchikov
+      given-names: Dmitry
+      orcid: "https://orcid.org/0000-0002-3683-1725"
+    - family-names: Kolesnikova
+      given-names: Sofia
+    - family-names: Langer
+      given-names: Christoph C. H.
+      orcid: "https://orcid.org/0000-0001-8751-1564"
+    - family-names: Goloborodko
+      given-names: Anton
+      orcid: "https://orcid.org/0000-0002-2210-8616"
+    - family-names: Gerlich
+      given-names: Daniel W.
+      orcid: "https://orcid.org/0000-0003-1637-3365"
+  journal: "The EMBO Journal"
+  volume: 45
+  issue: 19
+  start: 6883
+  end: 6913
+  year: 2026
+  doi: 10.1038/s44318-026-00902-0
